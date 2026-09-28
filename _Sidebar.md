@@ -1,3 +1,4 @@
 - [首页](Home)
 - [教师使用手册](教师使用手册)
 - [管理员审核与发布](管理员审核与发布)
+- [下载与更新（pre-alpha.7）](https://github.com/LittleDrinks/case-library/releases/tag/pre-alpha.7)
