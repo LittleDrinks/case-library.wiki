@@ -7,3 +7,4 @@
 - [管理员审核与发布](管理员审核与发布)
 - [平台资源管理](平台资源管理)
 - [遇到问题时](Home#遇到问题时)
+- [下载与更新](https://github.com/LittleDrinks/case-library/releases)
