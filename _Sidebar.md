@@ -8,3 +8,5 @@
 - [平台资源管理](平台资源管理)
 - [遇到问题时](Home#遇到问题时)
 - [下载与更新](https://github.com/LittleDrinks/case-library/releases)
+
+- [下一轮体验验收（规划中）](下一轮更新体验清单)
